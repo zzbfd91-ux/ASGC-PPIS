@@ -1,0 +1,355 @@
+
+
+Training a full model using all training data...
+
+ --- Focal_loss alpha = 0.25 ,将对背景类进行衰减,请在目标检测任务中使用 --- 
+
+========== Train epoch 1 ==========
+========== Evaluate Train set ==========
+Train loss:  0.09540536537944913
+Train binary acc:  0.8438859352344128
+Train AUC:  0.7002060823276623
+Train AUPRC:  0.2881356559462121
+
+========== Train epoch 2 ==========
+========== Evaluate Train set ==========
+Train loss:  0.09834225715589738
+Train binary acc:  0.8438859352344128
+Train AUC:  0.7129966739059579
+Train AUPRC:  0.31278572172149266
+
+========== Train epoch 3 ==========
+========== Evaluate Train set ==========
+Train loss:  0.10150599607941277
+Train binary acc:  0.8446713388110199
+Train AUC:  0.7620756919938518
+Train AUPRC:  0.39144109170270147
+
+========== Train epoch 4 ==========
+========== Evaluate Train set ==========
+Train loss:  0.10516247954108045
+Train binary acc:  0.8444598840019333
+Train AUC:  0.7713394312497561
+Train AUPRC:  0.3996588647282529
+
+========== Train epoch 5 ==========
+========== Evaluate Train set ==========
+Train loss:  0.10806236137262361
+Train binary acc:  0.8490061623972934
+Train AUC:  0.8077160380502073
+Train AUPRC:  0.469663736289329
+
+========== Train epoch 6 ==========
+========== Evaluate Train set ==========
+Train loss:  0.11075408065211988
+Train binary acc:  0.8601377477042049
+Train AUC:  0.8301875306566491
+Train AUPRC:  0.49737186914953496
+
+========== Train epoch 7 ==========
+========== Evaluate Train set ==========
+Train loss:  0.11236987329885631
+Train binary acc:  0.8623580231996133
+Train AUC:  0.8342666217151254
+Train AUPRC:  0.5117976096473055
+
+========== Train epoch 8 ==========
+========== Evaluate Train set ==========
+Train loss:  0.11522811318853658
+Train binary acc:  0.8459853794103431
+Train AUC:  0.8319984755763062
+Train AUPRC:  0.5075140450835166
+
+========== Train epoch 9 ==========
+========== Evaluate Train set ==========
+Train loss:  0.11876643161306125
+Train binary acc:  0.8438859352344128
+Train AUC:  0.8612143357403721
+Train AUPRC:  0.5581614814232582
+
+========== Train epoch 10 ==========
+========== Evaluate Train set ==========
+Train loss:  0.12117562527785045
+Train binary acc:  0.8737161672305461
+Train AUC:  0.8665634725139659
+Train AUPRC:  0.5846238217327087
+
+========== Train epoch 11 ==========
+========== Evaluate Train set ==========
+Train loss:  0.12393681551078836
+Train binary acc:  0.878760874818753
+Train AUC:  0.8806338389297719
+Train AUPRC:  0.6109759158930848
+
+========== Train epoch 12 ==========
+========== Evaluate Train set ==========
+Train loss:  0.12834626521000606
+Train binary acc:  0.8802259545674239
+Train AUC:  0.8833789596878778
+Train AUPRC:  0.6165652935948092
+
+========== Train epoch 13 ==========
+========== Evaluate Train set ==========
+Train loss:  0.1348206982641163
+Train binary acc:  0.8789723296278396
+Train AUC:  0.8864411275834149
+Train AUPRC:  0.6331026887448301
+
+========== Train epoch 14 ==========
+========== Evaluate Train set ==========
+Train loss:  0.13839554929447745
+Train binary acc:  0.8815097873368777
+Train AUC:  0.8899158294894078
+Train AUPRC:  0.6345257782242079
+
+========== Train epoch 15 ==========
+========== Evaluate Train set ==========
+Train loss:  0.14268872474214275
+Train binary acc:  0.8634908168197196
+Train AUC:  0.88785138192638
+Train AUPRC:  0.6365696185859968
+
+========== Train epoch 16 ==========
+========== Evaluate Train set ==========
+Train loss:  0.14664306819528164
+Train binary acc:  0.8769786128564524
+Train AUC:  0.8959206105829247
+Train AUPRC:  0.6580395687555386
+
+========== Train epoch 17 ==========
+========== Evaluate Train set ==========
+Train loss:  0.14867478446243051
+Train binary acc:  0.8867206379893668
+Train AUC:  0.8970731327939647
+Train AUPRC:  0.6664174342329223
+
+========== Train epoch 18 ==========
+========== Evaluate Train set ==========
+Train loss:  0.15460608600677844
+Train binary acc:  0.8833675688738521
+Train AUC:  0.8933953929262575
+Train AUPRC:  0.6388464429517461
+
+========== Train epoch 19 ==========
+========== Evaluate Train set ==========
+Train loss:  0.158633210389557
+Train binary acc:  0.8903455775737071
+Train AUC:  0.9011495129970338
+Train AUPRC:  0.6709348542436323
+
+========== Train epoch 20 ==========
+========== Evaluate Train set ==========
+Train loss:  0.16525462847537623
+Train binary acc:  0.8796369018849686
+Train AUC:  0.8978837634102407
+Train AUPRC:  0.6652648489919977
+
+========== Train epoch 21 ==========
+========== Evaluate Train set ==========
+Train loss:  0.16835132109637033
+Train binary acc:  0.8895299661672306
+Train AUC:  0.9047733422538224
+Train AUPRC:  0.6839311608420263
+
+========== Train epoch 22 ==========
+========== Evaluate Train set ==========
+Train loss:  0.17403724196249853
+Train binary acc:  0.8916898260028999
+Train AUC:  0.9025437593535335
+Train AUPRC:  0.6822571719774341
+
+========== Train epoch 23 ==========
+========== Evaluate Train set ==========
+Train loss:  0.17702358483732816
+Train binary acc:  0.8857237796036733
+Train AUC:  0.9036731418898327
+Train AUPRC:  0.681164855461409
+
+========== Train epoch 24 ==========
+========== Evaluate Train set ==========
+Train loss:  0.1829239401720955
+Train binary acc:  0.8941668680521991
+Train AUC:  0.9084727074921802
+Train AUPRC:  0.6977867465060781
+
+========== Train epoch 25 ==========
+========== Evaluate Train set ==========
+Train loss:  0.18657605653394482
+Train binary acc:  0.8881253020782987
+Train AUC:  0.9077842333366359
+Train AUPRC:  0.6959378157476221
+
+========== Train epoch 26 ==========
+========== Evaluate Train set ==========
+Train loss:  0.1913605488970608
+Train binary acc:  0.8879289511841469
+Train AUC:  0.9046194737199511
+Train AUPRC:  0.6907556844950341
+
+========== Train epoch 27 ==========
+========== Evaluate Train set ==========
+Train loss:  0.19555452684620897
+Train binary acc:  0.8928679313678105
+Train AUC:  0.910463027748742
+Train AUPRC:  0.7041514851708903
+
+========== Train epoch 28 ==========
+========== Evaluate Train set ==========
+Train loss:  0.20057831129092657
+Train binary acc:  0.8963267278878685
+Train AUC:  0.9075093373600627
+Train AUPRC:  0.7139817880226335
+
+========== Train epoch 29 ==========
+========== Evaluate Train set ==========
+Train loss:  0.20593850323540008
+Train binary acc:  0.888593523441276
+Train AUC:  0.9024490214073455
+Train AUPRC:  0.6761258615618688
+
+========== Train epoch 30 ==========
+========== Evaluate Train set ==========
+Train loss:  0.21001042149024096
+Train binary acc:  0.8918559690671822
+Train AUC:  0.9122592504118217
+Train AUPRC:  0.7082616657088152
+
+========== Train epoch 31 ==========
+========== Evaluate Train set ==========
+Train loss:  0.21401451715452227
+Train binary acc:  0.8946350894151764
+Train AUC:  0.9121720025998167
+Train AUPRC:  0.7005543842810402
+
+========== Train epoch 32 ==========
+========== Evaluate Train set ==========
+Train loss:  0.21909100508796955
+Train binary acc:  0.8989548090865153
+Train AUC:  0.9148326799089538
+Train AUPRC:  0.718600003536216
+
+========== Train epoch 33 ==========
+========== Evaluate Train set ==========
+Train loss:  0.223463749412648
+Train binary acc:  0.8913122281295311
+Train AUC:  0.9150688585325726
+Train AUPRC:  0.7184609708845802
+
+========== Train epoch 34 ==========
+========== Evaluate Train set ==========
+Train loss:  0.22838896022228425
+Train binary acc:  0.8934116723054616
+Train AUC:  0.9161021775654725
+Train AUPRC:  0.720406683578368
+
+========== Train epoch 35 ==========
+========== Evaluate Train set ==========
+Train loss:  0.2328062078463817
+Train binary acc:  0.8975803528274529
+Train AUC:  0.9183883698107284
+Train AUPRC:  0.7241227816849675
+
+========== Train epoch 36 ==========
+========== Evaluate Train set ==========
+Train loss:  0.2373681422211453
+Train binary acc:  0.8979579507008216
+Train AUC:  0.9194161615038265
+Train AUPRC:  0.7289395769637763
+
+========== Train epoch 37 ==========
+========== Evaluate Train set ==========
+Train loss:  0.24158913347713962
+Train binary acc:  0.8956470517158047
+Train AUC:  0.9220127090304153
+Train AUPRC:  0.7353498044825978
+
+========== Train epoch 38 ==========
+========== Evaluate Train set ==========
+Train loss:  0.24682463147861514
+Train binary acc:  0.8943934267762204
+Train AUC:  0.912802594667677
+Train AUPRC:  0.7172278367325166
+
+========== Train epoch 39 ==========
+========== Evaluate Train set ==========
+Train loss:  0.25212503456605406
+Train binary acc:  0.9004803044949251
+Train AUC:  0.9214443982378232
+Train AUPRC:  0.7343295845751832
+
+========== Train epoch 40 ==========
+========== Evaluate Train set ==========
+Train loss:  0.2562628847039388
+Train binary acc:  0.9033198405026583
+Train AUC:  0.923660947213711
+Train AUPRC:  0.7473631325526287
+
+========== Train epoch 41 ==========
+========== Evaluate Train set ==========
+Train loss:  0.2619336542344379
+Train binary acc:  0.9019755920734654
+Train AUC:  0.9210860172654701
+Train AUPRC:  0.7364507334683295
+
+========== Train epoch 42 ==========
+========== Evaluate Train set ==========
+Train loss:  0.2682065342714687
+Train binary acc:  0.9012506041565974
+Train AUC:  0.9227498010919585
+Train AUPRC:  0.7406472511038076
+
+========== Train epoch 43 ==========
+========== Evaluate Train set ==========
+Train loss:  0.27129472404004573
+Train binary acc:  0.9000120831319478
+Train AUC:  0.9213477087528017
+Train AUPRC:  0.7396006263989195
+
+========== Train epoch 44 ==========
+========== Evaluate Train set ==========
+Train loss:  0.27601195795985756
+Train binary acc:  0.9054192846785887
+Train AUC:  0.9254091511122615
+Train AUPRC:  0.7521713049928686
+
+========== Train epoch 45 ==========
+========== Evaluate Train set ==========
+Train loss:  0.27942755033156114
+Train binary acc:  0.9040448284195264
+Train AUC:  0.9207599319231219
+Train AUPRC:  0.7445557835734194
+
+========== Train epoch 46 ==========
+========== Evaluate Train set ==========
+Train loss:  0.28577687372704463
+Train binary acc:  0.903395360077332
+Train AUC:  0.9251646364567485
+Train AUPRC:  0.7427685154564766
+
+========== Train epoch 47 ==========
+========== Evaluate Train set ==========
+Train loss:  0.28967274573748697
+Train binary acc:  0.9038937892701788
+Train AUC:  0.9254797242630436
+Train AUPRC:  0.7459383783303741
+
+========== Train epoch 48 ==========
+========== Evaluate Train set ==========
+Train loss:  0.2949964154266312
+Train binary acc:  0.9000120831319478
+Train AUC:  0.9292552601227064
+Train AUPRC:  0.761146184101617
+
+========== Train epoch 49 ==========
+========== Evaluate Train set ==========
+Train loss:  0.29875151897797325
+Train binary acc:  0.9073072740454325
+Train AUC:  0.9319342199047845
+Train AUPRC:  0.7640948093161201
+
+========== Train epoch 50 ==========
+========== Evaluate Train set ==========
+Train loss:  0.30423348111485293
+Train binary acc:  0.9046942967617206
+Train AUC:  0.9296975061820318
+Train AUPRC:  0.759036817420111
